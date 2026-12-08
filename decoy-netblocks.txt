@@ -14,8 +14,8 @@
 #
 # Homepage:  https://cyberspf.com
 # License:   free for any use, including commercial, with attribution.
-# Generated: 2026-12-08 10:07 UTC
-# Entries:   21
+# Generated: 2026-12-08 15:07 UTC
+# Entries:   22
 
 2.57.121.0/24
 2.57.122.0/24
@@ -33,6 +33,7 @@
 152.32.211.0/24
 152.32.229.0/24
 152.32.254.0/24
+154.51.59.0/24
 156.232.13.0/24
 165.154.36.0/24
 165.154.60.0/24
