@@ -11,8 +11,8 @@
 #
 # Homepage:  https://cyberspf.com
 # License:   free for any use, including commercial, with attribution.
-# Generated: 2026-12-09 09:07 UTC
-# Entries:   483
+# Generated: 2026-12-09 10:07 UTC
+# Entries:   486
 #
 # A plain IP list, for firewall tools (pfBlockerNG / ipset / CrowdSec /
 # fail2ban). These are IP addresses, not domains.
@@ -42,6 +42,7 @@
 14.225.174.232
 20.38.175.95
 20.68.45.35
+20.74.245.237
 20.116.34.103
 20.160.86.7
 20.184.59.236
@@ -156,6 +157,7 @@
 74.225.156.91
 76.132.238.43
 77.90.185.29
+77.239.124.144
 77.239.124.149
 77.239.124.151
 77.239.124.155
@@ -430,6 +432,7 @@
 192.253.248.218
 192.253.248.220
 192.253.248.221
+192.255.209.14
 193.32.162.19
 193.32.162.84
 193.46.255.86
